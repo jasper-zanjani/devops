@@ -1,3 +1,5 @@
-**References**
+There are [three types](https://learn.microsoft.com/en-us/entra/identity-platform/app-objects-and-service-principals) of service principal:
 
--   [Register a Microsoft Entra app and create a service principal](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal)
+- Application
+- [Managed identity](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)
+- Legacy app, created before app registrations were introduced
